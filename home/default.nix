@@ -214,6 +214,8 @@ in
     android-tools
     scrcpy
     lua-language-server
+    discordo
+
   ];
 
   fonts.fontconfig.enable = true;
