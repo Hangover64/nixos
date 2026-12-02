@@ -193,7 +193,7 @@ in
     jetbrains.rust-rover
     jetbrains.ruby-mine
     jetbrains.webstorm
-    jetbrains.clion
+    #jetbrains.clion
     jetbrains.goland
 
     #cli
@@ -216,6 +216,7 @@ in
     scrcpy
     lua-language-server
     discordo
+    unityhub
 
   ];
 
