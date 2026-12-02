@@ -4,5 +4,5 @@ hl.monitor({
   position = "0x0",
   scale = 1.5,
   bitdepth = 10,
-  cm = "hdr",
+  cm = "wide",
 })
