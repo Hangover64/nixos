@@ -6,5 +6,5 @@ hl.monitor({
   bitdepth = 10,
   cm = "hdr",
   sdrbrightness = 1.6,
-  sdrsaturation = 0.5,
+  sdrsaturation = 1,
 })
