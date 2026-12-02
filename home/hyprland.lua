@@ -58,6 +58,9 @@ hl.config({
     xwayland = {
       force_zero_scaling = true,
     },
+    render = {
+      cm_auto_hdr = 1,
+    },
     general = {
         gaps_in     = 5,
         gaps_out    = 5,
