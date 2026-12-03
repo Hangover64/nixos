@@ -214,6 +214,7 @@ in
     jetbrains.ruby-mine
     jetbrains.webstorm
     jetbrains.clion
+    jetbrains.rider
     jetbrains.goland
 
     #cli
