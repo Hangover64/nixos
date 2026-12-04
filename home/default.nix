@@ -177,6 +177,7 @@ in
     })
     vivaldi-ffmpeg-codecs
     tor-browser
+    arti
     libreoffice
     pavucontrol
     networkmanagerapplet
