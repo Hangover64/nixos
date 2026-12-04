@@ -239,6 +239,7 @@ in
     lua-language-server
     discordo
     unityhub
+    gitlab-runner
 
   ];
 
