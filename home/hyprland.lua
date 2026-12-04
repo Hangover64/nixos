@@ -33,7 +33,7 @@ end
 -- =============================================================================
 hl.on("hyprland.start", function()
     hl.exec_cmd("dbus-update-activation-environment --systemd --all && systemctl --user start nixos-fake-graphical-session.target")
-    hl.exec_cmd("hypridle")
+    --hl.exec_cmd("hypridle")
     hl.exec_cmd("sleep 5m && ~/nixos/wallpaper.sh")
     if hostname == "nixos-desktop" then 
       hl.exec_cmd("~/Scripts/interfaceStartup.sh")
@@ -57,6 +57,9 @@ hl.env("NIXOS_OZONE_WL", "1")
 hl.config({
     xwayland = {
       force_zero_scaling = true,
+    },
+    render = {
+      cm_auto_hdr = 1,
     },
     general = {
         gaps_in     = 5,

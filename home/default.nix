@@ -118,7 +118,27 @@ in
   xdg.configFile."fastfetch".source = ../dotfiles/fastfetch;
   xdg.configFile."yazi".source = ../dotfiles/yazi;
   xdg.configFile."niri".source = ../dotfiles/niri;
+  xdg.configFile."bongocat".source = ../dotfiles/bongocat;
   xdg.configFile."fish/themes/Dracula Official.theme".source = ../dotfiles/fish/themes/dracula;
+
+  # Wayland Bongo Cat service (replaces broken autostart in hyprland.lua & works in Niri too)
+  systemd.user.services.bongocat = {
+    Unit = {
+      Description = "Wayland Bongo Cat overlay";
+      After = [ "graphical-session.target" ];
+      PartOf = [ "graphical-session.target" ];
+      X-Restart-Triggers = [ "${config.xdg.configFile."bongocat".source}" ];
+    };
+    Service = {
+      ExecStart = "${pkgs.wayland-bongocat}/bin/bongocat";
+      Restart = "on-failure";
+      RestartSec = 3;
+      Slice = "session.slice";
+    };
+    Install = {
+      WantedBy = [ "graphical-session.target" ];
+    };
+  };
   
   # Starship
   programs.starship = {
@@ -140,6 +160,7 @@ in
   # Packages
   home.packages = with pkgs; [
     # GUI Apps
+    drawio
     okteta
     stellarium
     proton-pass
@@ -156,6 +177,7 @@ in
     })
     vivaldi-ffmpeg-codecs
     tor-browser
+    arti
     libreoffice
     pavucontrol
     networkmanagerapplet
@@ -192,7 +214,8 @@ in
     jetbrains.rust-rover
     jetbrains.ruby-mine
     jetbrains.webstorm
-    jetbrains.clion
+    #jetbrains.clion
+    #jetbrains.rider
     jetbrains.goland
 
     #cli
@@ -214,6 +237,10 @@ in
     android-tools
     scrcpy
     lua-language-server
+    discordo
+    unityhub
+    gitlab-runner
+
   ];
 
   fonts.fontconfig.enable = true;
