@@ -214,8 +214,8 @@ in
     jetbrains.rust-rover
     jetbrains.ruby-mine
     jetbrains.webstorm
-    jetbrains.clion
-    jetbrains.rider
+    #jetbrains.clion
+    #jetbrains.rider
     jetbrains.goland
 
     #cli
