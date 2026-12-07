@@ -195,6 +195,7 @@ in
     telegram-desktop
     rclone
     wireshark
+    epic-games-launcher
     #winboat
 
     # Misc
