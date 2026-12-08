@@ -241,6 +241,7 @@ in
     discordo
     unityhub
     gitlab-runner
+    eslint
 
   ];
 
