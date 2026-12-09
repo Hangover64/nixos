@@ -242,6 +242,7 @@ in
     unityhub
     gitlab-runner
     eslint
+    snx-rs
 
   ];
 
