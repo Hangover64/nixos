@@ -211,13 +211,13 @@ in
     wayland-bongocat
 
     #Jetbrains
-    jetbrains.idea
-    jetbrains.rust-rover
-    jetbrains.ruby-mine
-    jetbrains.webstorm
-    #jetbrains.clion
-    #jetbrains.rider
-    jetbrains.goland
+    intellij-idea
+    rust-rover
+    ruby-mine
+    webstorm
+    clion
+    rider
+    goland
 
     #cli
     ani-cli
