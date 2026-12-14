@@ -74,6 +74,9 @@ in
       environment = [];
     };
     settings = {
+      background = {
+        wallpaperEnabled = false;
+      };
       paths = {
         wallpaperDir = "~/Pictures/Wallpapers";
       };
