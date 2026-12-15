@@ -218,8 +218,8 @@ in
     rust-rover
     ruby-mine
     webstorm
-    #clion
-    #rider
+    clion
+    rider
     goland
 
     #cli
