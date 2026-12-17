@@ -13,14 +13,23 @@
   fileSystems."/mnt/media" = {
     device = "/dev/disk/by-uuid/922C2CF22C2CD2D1";
     fsType = "ntfs-3g";
-    options = [ "defaults" "x-systemd.automount" "noauto" "nofail" ];
+    options = [
+      "defaults"
+      "x-systemd.automount"
+      "x-systemd.device-timeout=5s"
+      "x-systemd.mount-timeout=10s"
+      "noauto"
+      "nofail"
+    ];
   };
 
-# AMD GPU kernel params
+# AMD GPU & USB storage kernel params
   boot.kernelParams = [
     "amdgpu.ppfeaturemask=0xffffffff"
-      "amdgpu.noretry=0"
-      "amdgpu.freesync=0"
+    "amdgpu.noretry=0"
+    "amdgpu.freesync=0"
+    # Disable UAS for Intenso/JMicron JMS578 USB 3.0 bridge (/mnt/media) to prevent disconnects
+    "usb-storage.quirks=152d:578e:u"
   ];
 
 # GPU
