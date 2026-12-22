@@ -35,7 +35,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("dbus-update-activation-environment --systemd --all && systemctl --user start nixos-fake-graphical-session.target")
     --hl.exec_cmd("hypridle")
     hl.exec_cmd("~/Scripts/drive-uploader.sh")
-    hl.exec_cmd("sleep 5m && ~/Scripts/drive-downloader.sh")
+    hl.exec_cmd("sleep 1h && ~/Scripts/drive-downloader.sh")
     if hostname == "nixos-desktop" then 
       hl.exec_cmd("~/Scripts/interfaceStartup.sh")
     end
