@@ -73,7 +73,7 @@
 #Hardware
       coolercontrold
       coolercontrol-gui
-      coolercontrol-ui
+      coolercontrold.ui
       
 
 # Terminal
