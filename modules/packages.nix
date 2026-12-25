@@ -71,9 +71,9 @@
       smplayer
 
 #Hardware
-      coolercontrol.coolercontrold
-      coolercontrol.coolercontrol-gui
-      coolercontrol.coolercontrol-ui-data
+      coolercontrold
+      coolercontrol-gui
+      coolercontrol.ui
       
 
 # Terminal
