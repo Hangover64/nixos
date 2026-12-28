@@ -174,7 +174,7 @@ in
     obsidian
     spotify
     discord
-    discord-canary
+    discord-phoenix
     kdePackages.dolphin
     (vivaldi.override {
       proprietaryCodecs = true;
