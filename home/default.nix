@@ -163,7 +163,7 @@ in
   # Packages
   home.packages = with pkgs; [
     # GUI Apps
-    drawio
+    #drawio
     okteta
     stellarium
     proton-pass
