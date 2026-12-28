@@ -2,6 +2,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ./tobiifree.nix
   ];
 
   fileSystems."/mnt/data" = {
