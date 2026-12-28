@@ -247,6 +247,8 @@ in
     gitlab-runner
     eslint
     snx-rs
+    cmake
+    ninja
 
   ];
 
