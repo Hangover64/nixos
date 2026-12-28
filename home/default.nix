@@ -163,7 +163,7 @@ in
   # Packages
   home.packages = with pkgs; [
     # GUI Apps
-    #drawio
+    drawio
     okteta
     stellarium
     proton-pass
@@ -174,7 +174,7 @@ in
     obsidian
     spotify
     discord
-    #discord-phoenix
+    discord-phoenix
     kdePackages.dolphin
     (vivaldi.override {
       proprietaryCodecs = true;
