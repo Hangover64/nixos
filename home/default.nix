@@ -249,6 +249,7 @@ in
     snx-rs
     cmake
     ninja
+    dotnet-sdk
 
   ];
 
