@@ -60,8 +60,13 @@
   nixpkgs.config.allowUnfree = true;
 
   programs.fish.enable = true;
-  programs.nix-ld.enable = true;
-  programs.nix-ld.libraries = with pkgs; [ ];
+  programs.nix-ld = {
+    enable = true;
+    libraries = with pkgs; [
+    stdenv.cc.cc.lib
+    ncurses
+    ];
+  };
 
   services.power-profiles-daemon.enable = true;
   services.printing.enable = true;
