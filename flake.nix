@@ -29,6 +29,10 @@
       url = "path:/home/hendrikf/Documents/nixos-secrets";
       flake = false;
     };
+
+    tobiifree = {
+      url = "github:Aetherall/tobiifree";
+    };
   };
 
   outputs = { self, nixpkgs, caelestia-shell, creds, ... }@inputs:
