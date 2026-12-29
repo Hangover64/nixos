@@ -239,6 +239,7 @@ in
     rpi-imager
     antigravity-cli
     #Developement
+    vscode
     android-tools
     scrcpy
     lua-language-server
