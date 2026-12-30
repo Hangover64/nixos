@@ -200,6 +200,7 @@ in
     rclone
     wireshark
     epic-games-launcher
+    bitwarden-desktop
     #winboat
 
     # Misc
